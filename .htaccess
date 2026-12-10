@@ -1,0 +1,2 @@
+# Never allow direct browsing of these folders
+Options -Indexes
